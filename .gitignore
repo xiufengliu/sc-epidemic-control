@@ -1,0 +1,40 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# === LaTeX auxiliary files ===
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.spl
+*.toc
+*.lof
+*.lot
+*.run.xml
+*.bcf
+
+# === IDE / OS ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === Data (large raw files — kept via Git LFS or downloaded separately) ===
+# Uncomment the next line if the raw SNAP datasets should not be tracked:
+# data/*.txt
+
+# === Intermediate results (reproducible) ===
+# results/*.csv
+# results/*.json

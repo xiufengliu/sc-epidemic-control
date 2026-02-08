@@ -1,0 +1,5 @@
+strategy,wins,win_rate
+No control,0,0.0
+Uniform,0,0.0
+Degree-based,49,0.4083333333333333
+Adaptive,71,0.5916666666666667

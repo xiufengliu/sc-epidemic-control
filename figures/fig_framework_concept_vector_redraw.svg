@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1664" height="944" viewBox="0 0 1664 944">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f3f3f3"/>
+      <stop offset="100%" stop-color="#d8d8d8"/>
+    </radialGradient>
+
+    <linearGradient id="panelCenterGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eadfee"/>
+      <stop offset="100%" stop-color="#e7d9ee"/>
+    </linearGradient>
+
+    <linearGradient id="panelTopRightGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9dfef"/>
+      <stop offset="100%" stop-color="#d6cde5"/>
+    </linearGradient>
+
+    <linearGradient id="panelBottomRightGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d5eaef"/>
+      <stop offset="100%" stop-color="#c7dee2"/>
+    </linearGradient>
+
+    <linearGradient id="nodeGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9f0dc"/>
+      <stop offset="100%" stop-color="#bfe0c6"/>
+    </linearGradient>
+
+    <linearGradient id="nodeRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbc3bc"/>
+      <stop offset="100%" stop-color="#f59f95"/>
+    </linearGradient>
+
+    <linearGradient id="arrowFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e1e1e1"/>
+      <stop offset="100%" stop-color="#bfc0c1"/>
+    </linearGradient>
+
+    <marker id="arrowGray" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 z" fill="#bbbcc0"/>
+    </marker>
+
+    <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 z" fill="#e99191"/>
+    </marker>
+
+    <marker id="arrowPink" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 z" fill="#efb7b7"/>
+    </marker>
+
+    <marker id="arrowBlack" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 z" fill="#111"/>
+    </marker>
+
+    <marker id="arrowGreenWide" markerWidth="11" markerHeight="11" refX="9.8" refY="5.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#c8e7c6"/>
+    </marker>
+
+    <marker id="arrowOrangeWide" markerWidth="11" markerHeight="11" refX="9.8" refY="5.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#f3b2a5"/>
+    </marker>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.2" flood-color="#777" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1664" height="944" fill="url(#bgGrad)"/>
+
+  <!-- Left title -->
+  <text x="50" y="170" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#111" letter-spacing="0.2">
+    Supply Chain Network
+    <tspan font-family="Times New Roman, Times, serif" font-style="italic"> G = (N, E)</tspan>
+  </text>
+
+  <text x="397" y="242" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#111">
+    <tspan font-family="Times New Roman, Times, serif" font-style="italic">β</tspan>: transmission
+  </text>
+  <text x="397" y="292" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#111">
+    <tspan font-family="Times New Roman, Times, serif" font-style="italic">γ</tspan>: recovery
+  </text>
+
+  <!-- Left network -->
+  <g opacity="0.95" fill="none" stroke="#b8b9bd" stroke-width="3.4" stroke-linecap="round" marker-end="url(#arrowGray)">
+    <path d="M150 250 L313 223"/>
+    <path d="M150 250 L236 309"/>
+    <path d="M150 250 L171 391"/>
+    <path d="M150 250 L183 535"/>
+
+    <path d="M313 223 L364 324"/>
+    <path d="M236 309 L313 223"/>
+    <path d="M364 324 L236 309"/>
+    <path d="M364 324 L462 356"/>
+    <path d="M364 324 L430 479"/>
+
+    <path d="M236 309 L171 391"/>
+    <path d="M236 309 L150 250"/>
+    <path d="M171 391 L49 517"/>
+    <path d="M171 391 L183 535"/>
+    <path d="M171 391 L263 508"/>
+
+    <path d="M49 517 L64 670"/>
+    <path d="M49 517 C122 520 156 526 183 535"/>
+    <path d="M183 535 L263 508"/>
+    <path d="M183 535 L64 670"/>
+    <path d="M183 535 C113 560 90 592 64 670"/>
+
+    <path d="M263 508 L364 324"/>
+    <path d="M263 508 L377 537"/>
+    <path d="M263 508 L305 608"/>
+    <path d="M263 508 L430 479"/>
+    <path d="M263 508 L183 535"/>
+    <path d="M263 508 C300 565 334 570 377 537"/>
+
+    <path d="M377 537 L305 608"/>
+    <path d="M377 537 L430 479"/>
+    <path d="M377 537 L431 657"/>
+
+    <path d="M305 608 L431 657"/>
+    <path d="M305 608 L217 700"/>
+    <path d="M305 608 L346 750"/>
+
+    <path d="M430 479 L514 582"/>
+    <path d="M430 479 L364 324"/>
+    <path d="M514 582 L431 657"/>
+    <path d="M431 657 L346 750"/>
+    <path d="M431 657 L305 608"/>
+
+    <path d="M217 700 L64 670"/>
+    <path d="M217 700 L346 750"/>
+    <path d="M64 670 L49 517"/>
+    <path d="M217 700 C140 708 102 697 64 670"/>
+  </g>
+
+  <g opacity="0.88" fill="none" stroke-linecap="round">
+    <path d="M183 535 L171 391" stroke="#eb9f9f" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M171 391 L263 508" stroke="#e59090" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M263 508 L364 324" stroke="#e58a8a" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M263 508 L305 608" stroke="#e98e8e" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M263 508 L183 535" stroke="#f1b4b4" stroke-width="6" marker-end="url(#arrowPink)"/>
+    <path d="M263 508 C209 585 145 629 64 670" stroke="#e68c8c" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M263 508 C303 548 344 560 377 537" stroke="#f1b6b6" stroke-width="6" marker-end="url(#arrowPink)"/>
+    <path d="M377 537 L430 479" stroke="#efaaaa" stroke-width="6" marker-end="url(#arrowPink)"/>
+    <path d="M430 479 L431 657" stroke="#e89090" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M431 657 L305 608" stroke="#e58b8b" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M305 608 L217 700" stroke="#edaaaa" stroke-width="6" marker-end="url(#arrowPink)"/>
+    <path d="M431 657 L514 582" stroke="#e98e8e" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <path d="M364 324 L377 537" stroke="#efb1b1" stroke-width="6" marker-end="url(#arrowPink)"/>
+  </g>
+
+  <g stroke="#1f1f1f" stroke-width="3" filter="url(#softShadow)">
+    <circle cx="150" cy="250" r="26" fill="url(#nodeGreen)"/>
+    <circle cx="313" cy="223" r="15" fill="url(#nodeGreen)"/>
+    <circle cx="236" cy="309" r="15" fill="url(#nodeGreen)"/>
+    <circle cx="364" cy="324" r="28" fill="url(#nodeRed)"/>
+    <circle cx="462" cy="356" r="14" fill="url(#nodeRed)"/>
+    <circle cx="171" cy="391" r="28" fill="url(#nodeRed)"/>
+    <circle cx="49" cy="517" r="28" fill="url(#nodeGreen)"/>
+    <circle cx="183" cy="535" r="24" fill="url(#nodeGreen)"/>
+    <circle cx="263" cy="508" r="30" fill="url(#nodeGreen)"/>
+    <circle cx="377" cy="537" r="26" fill="url(#nodeRed)"/>
+    <circle cx="305" cy="608" r="27" fill="url(#nodeRed)"/>
+    <circle cx="430" cy="479" r="28" fill="url(#nodeGreen)"/>
+    <circle cx="514" cy="582" r="27" fill="url(#nodeGreen)"/>
+    <circle cx="431" cy="657" r="30" fill="url(#nodeRed)"/>
+    <circle cx="217" cy="700" r="27" fill="url(#nodeRed)"/>
+    <circle cx="64" cy="670" r="25" fill="url(#nodeRed)"/>
+    <circle cx="346" cy="750" r="24" fill="url(#nodeGreen)"/>
+  </g>
+
+  <!-- Left to center arrow -->
+  <polygon points="505,435 590,435 590,404 654,464 590,524 590,493 505,493" fill="url(#arrowFill)" stroke="#b7b8bc" stroke-width="2"/>
+
+  <!-- Center panel -->
+  <rect x="654" y="145" width="511" height="654" rx="30" ry="30" fill="url(#panelCenterGrad)" stroke="#adadb1" stroke-width="3" stroke-dasharray="12 10"/>
+
+  <text x="911" y="217" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="62" font-style="italic" fill="#111">β·A·I</text>
+
+  <path d="M754 332 C 808 228 946 201 1044 271" fill="none" stroke="#111" stroke-width="4" marker-end="url(#arrowBlack)"/>
+  <path d="M1044 332 C 1000 439 865 470 754 395" fill="none" stroke="#111" stroke-width="4" marker-end="url(#arrowBlack)"/>
+
+  <circle cx="754" cy="332" r="58" fill="url(#nodeGreen)" stroke="#111" stroke-width="3" filter="url(#softShadow)"/>
+  <circle cx="1057" cy="332" r="58" fill="url(#nodeRed)" stroke="#111" stroke-width="3" filter="url(#softShadow)"/>
+  <text x="754" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="68" fill="#111">S</text>
+  <text x="1057" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="68" fill="#111">I</text>
+  <text x="906" y="519" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="64" font-style="italic" fill="#111">γ</text>
+
+  <rect x="736" y="545" width="311" height="110" rx="31" ry="31" fill="#fbfbfa" stroke="#1a1a1a" stroke-width="3.2" filter="url(#softShadow)"/>
+  <text x="892" y="616" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="58" fill="#111">
+    <tspan font-style="italic">R</tspan>
+    <tspan baseline-shift="sub" font-size="36">0</tspan>
+    <tspan baseline-shift="super" font-size="30">SC</tspan>
+    <tspan baseline-shift="baseline"> = </tspan>
+    <tspan font-style="italic">β</tspan>
+    <tspan>/</tspan>
+    <tspan font-style="italic">γ</tspan>
+    <tspan>·</tspan>
+    <tspan font-style="italic">ρ</tspan>
+    <tspan>(</tspan>
+    <tspan font-style="italic">A</tspan>
+    <tspan>)</tspan>
+  </text>
+
+  <path d="M888 654 C 874 674 856 692 808 709" fill="none" stroke="#cbe8c8" stroke-width="26" stroke-linecap="round" marker-end="url(#arrowGreenWide)" opacity="0.86"/>
+  <path d="M894 654 C 915 676 944 694 1011 709" fill="none" stroke="#f2b2a6" stroke-width="26" stroke-linecap="round" marker-end="url(#arrowOrangeWide)" opacity="0.86"/>
+
+  <rect x="668" y="690" width="246" height="48" fill="#cae6ca" opacity="0.9"/>
+  <rect x="931" y="690" width="244" height="48" fill="#f6aaa0" opacity="0.92"/>
+
+  <text x="791" y="722" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="46" fill="#111">
+    <tspan font-style="italic">R</tspan><tspan baseline-shift="sub" font-size="30">0</tspan>
+    <tspan baseline-shift="baseline"> &lt; 1 → </tspan>
+    <tspan font-family="Arial, Helvetica, sans-serif">Extinction</tspan>
+  </text>
+
+  <text x="1053" y="722" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="46" fill="#111">
+    <tspan font-style="italic">R</tspan><tspan baseline-shift="sub" font-size="30">0</tspan>
+    <tspan baseline-shift="baseline"> &gt; 1 → </tspan>
+    <tspan font-family="Arial, Helvetica, sans-serif">Endemic</tspan>
+  </text>
+
+  <!-- Center to right arrow -->
+  <polygon points="1118,435 1203,435 1203,404 1267,464 1203,524 1203,493 1118,493" fill="url(#arrowFill)" stroke="#b7b8bc" stroke-width="2"/>
+
+  <!-- Top-right: bifurcation panel -->
+  <rect x="1285" y="145" width="352" height="300" rx="28" ry="28" fill="url(#panelTopRightGrad)" stroke="#adadb2" stroke-width="3"/>
+  <text x="1461" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" fill="#111">Bifurcation Analysis</text>
+
+  <text x="1309" y="304" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#111">Stability</text>
+  <line x1="1308" y1="318" x2="1438" y2="318" stroke="#111" stroke-width="3"/>
+
+  <g fill="none" stroke="#111" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1518 267 C1466 268 1423 277 1407 318 C1418 355 1473 368 1549 355 C1594 346 1601 297 1572 279 C1542 262 1492 263 1470 287 C1452 308 1458 342 1476 353 C1490 362 1530 367 1578 375"/>
+    <path d="M1503 259 C1526 257 1550 255 1578 252"/>
+    <ellipse cx="1548" cy="318" rx="29" ry="37"/>
+    <circle cx="1503" cy="268" r="8"/>
+    <circle cx="1507" cy="355" r="8"/>
+    <path d="M1416 384 L1407 318" marker-end="url(#arrowBlack)"/>
+  </g>
+
+  <text x="1416" y="381" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#111">Hopf</text>
+  <text x="1500" y="368" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#111">Oscillations</text>
+  <text x="1372" y="414" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#111">Oscillations</text>
+
+  <!-- Bottom-right: optimal control panel -->
+  <rect x="1285" y="516" width="352" height="280" rx="28" ry="28" fill="url(#panelBottomRightGrad)" stroke="#aab9bd" stroke-width="3"/>
+  <text x="1461" y="569" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" fill="#111">Optimal Control</text>
+
+  <g fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round">
+    <path d="M1341 587 L1341 704"/>
+    <path d="M1341 704 L1551 704"/>
+    <path d="M1360 600 C1405 700 1474 696 1535 695"/>
+  </g>
+
+  <text x="1354" y="610" font-family="Times New Roman, Times, serif" font-size="52" font-style="italic" fill="#111">u(t):</text>
+  <text x="1452" y="610" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#111">transmission</text>
+  <text x="1451" y="647" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#111">reduction</text>
+
+  <text x="1348" y="742" font-family="Times New Roman, Times, serif" font-size="52" font-style="italic" fill="#111">v(t):</text>
+  <text x="1411" y="742" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#111">recovery</text>
+  <text x="1411" y="779" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#111">enhancement</text>
+</svg>
